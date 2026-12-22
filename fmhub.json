@@ -1,7 +1,7 @@
 {
   "what": "A tool for trombone training",
   "author": "Phantazometha",
-  "kinds": ["learn"],
+  "kinds": ["other"],
   "cheat": "README.md",
   "image": "assets/logo.png",
   "color": "#FF7A00",
