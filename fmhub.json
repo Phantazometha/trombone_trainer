@@ -1,0 +1,11 @@
+{
+  "what": "A tool for trombone training",
+  "author": "Phantazometha",
+  "kinds": ["groove"],
+  "play": "https://you.github.io/yours/emu/",
+  "editor": "https://you.github.io/yours/editor/",
+  "cheat": "https://you.github.io/yours/cheatsheet.pdf",
+  "image": "docs/card.png",
+  "color": "#FF7A00",
+  "sounds": "own"
+}
