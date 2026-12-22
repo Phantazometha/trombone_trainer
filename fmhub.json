@@ -5,5 +5,6 @@
   "cheat": "README.md",
   "image": "assets/logo.png",
   "color": "#FF7A00",
-  "sounds": "own"
+  "sounds": "own",
+  "verify": "hub-ef0c44d8"
 }
