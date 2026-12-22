@@ -3,8 +3,9 @@
   "author": "Phantazometha",
   "kinds": ["other"],
   "cheat": "README.md",
-  "image": "assets/logo.png",
-  "color": "#FF7A00",
-  "sounds": "own",
-  "verify": "hub-ef0c44d8"
+  "image": "assets/card.png",
+  "verify": "hub-ef0c44d8",
+  "devices": ["m-vave-fm-1"],
+  "color": "#FFC02A",
+  "sounds": "none – all synthesised"
 }
